@@ -1,0 +1,16 @@
+[project]
+name = "local-llm"
+version = "0.1.0"
+description = "本地启动大模型"
+readme = "README.md"
+authors = [
+    { name = "seekplum", email = "1131909224@qq.com" }
+]
+requires-python = ">=3.14.10"
+dependencies = [
+    "huggingface-hub[cli]>=2.8.0",
+    "mlx-vlm",
+]
+
+[tool.uv.sources]
+mlx-vlm = { git = "https://github.com/Neywa-Labs/mlx-vlm.git", rev = "main" }
